@@ -1,5 +1,5 @@
 streamlit>=1.30.0
-streamlit-ketcher>=0.7.0
+streamlit-ketcher==0.0.1
 rdkit>=2023.09.1
 pandas>=2.0.0
 numpy>=1.24.0
